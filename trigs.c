@@ -101,7 +101,6 @@ int main() {
     int a;
     scanf("%d",&a);
 
-
     // // scan for the value of x and Reduce it by a factor of 2pi
     // printf("Enter the value of x: ");
     // double x;
@@ -128,47 +127,4 @@ int main() {
     // printf("%.10lf\n", "Value of arcsecx: ", ((Pi/2)-ASin(1.0/x)));
     // printf("%.10lf\n", "Value of arccotx: ", ((Pi/2)-ATan(1.0/x)));
 
-    // int a;
-    // scanf("%d");
-
-}
-
-
-int main(){
-    // int size = 6;
-    // int arr[size];
-
-    // // Getting the size of array
-    // size = sizeof(arr)/sizeof(int);
-
-    // for(int i =0; i < size; i++){
-    //     printf("%s", "Enter the ");
-    //     printf("%d", i+1);
-    //     printf("%s", " number: ");
-    //     scanf("%d", &arr[i]);
-    //     continue;
-    // }
-
-    // for (int i=0; i<size; i++){
-    //     printf("%d", i+1);
-    //     printf("%s", " number is: ");
-    //     printf("%d", arr[i]);
-    //     printf("\n");
-    // }
-
-    // // String is 1 D array with a null character at the end of the string
-    // char str[31];
-    // printf("Enter the value of your string(max 30 characters): ");
-    // fgets(str, 31, stdin);
-    // int len = 0;
-    // for(int i = 0; i < 31; i++){
-    //     if (str[i] == '\0' || str[i] == '\n'){
-    //         break;
-    //     }
-    //     else{
-    //         len++;
-    //     }
-    // }
-    // printf("%s","Size of String is: ");
-    // printf("%d", len);
 }
