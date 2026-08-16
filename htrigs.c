@@ -9,16 +9,16 @@ double Reducing_number(double x){
     return fmod(x, 2*Pi);
 }
 
-// arcsin function
-double ASin(double x){
-    int i = 0;
+// sinh function
+double Sinh(double x){
+    int i = 1;
     double s, t0, t1, ratio;
 
     s = x;
     t0 = x;
     
     do{
-        t1 = (((((2*i)+1)*((2*i)+1))*(x)*(x))/(((2*i)+2) * ((2*i)+3)))*t0;
+        t1 = (((x)*(x))/((2*i) * ((2*i)+1)))*t0;
         s += t1;
         i++;
         ratio = t1 / t0;
@@ -28,16 +28,16 @@ double ASin(double x){
     return s;
 }
 
-// arctan function
-double ATan(double x){
-    int i = 0;
+// cosh function
+double Cosh(double x){
+    int i = 1;
     double s, t0, t1, ratio;
 
-    s = x;
-    t0 = x;
-
+    s = 1.0;
+    t0 = 1.0;
+    
     do{
-        t1 = (((-1)*(x*x)*((2*i)+1))/((2*i)+3))*t0;
+        t1 = (((x)*(x))/((2*i) * ((2*i)-1)))*t0;
         s += t1;
         i++;
         ratio = t1 / t0;

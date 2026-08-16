@@ -4,6 +4,43 @@
 #define Decimal_digit 1.0e-10
 #define Pi 3.14159265358979323846
 
+// arcsin function
+double ASin(double x){
+    int i = 0;
+    double s, t0, t1, ratio;
+
+    s = x;
+    t0 = x;
+    
+    do{
+        t1 = (((((2*i)+1)*((2*i)+1))*(x)*(x))/(((2*i)+2) * ((2*i)+3)))*t0;
+        s += t1;
+        i++;
+        ratio = t1 / t0;
+        t0 = t1;
+    }
+    while (ABS(ratio) >= Decimal_digit);
+    return s;
+}
+
+// arctan function
+double ATan(double x){
+    int i = 0;
+    double s, t0, t1, ratio;
+
+    s = x;
+    t0 = x;
+
+    do{
+        t1 = (((-1)*(x*x)*((2*i)+1))/((2*i)+3))*t0;
+        s += t1;
+        i++;
+        ratio = t1 / t0;
+        t0 = t1;
+    }
+    while (ABS(ratio) >= Decimal_digit);
+    return s;
+}
 
 int main() {
 
